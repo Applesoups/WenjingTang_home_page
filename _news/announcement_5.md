@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🚀 [RoboEden](https://roboticsjtu.github.io/RoboEden-website/) is now available ([Website](https://roboticsjtu.github.io/RoboEden-website/) / [Code](https://github.com/RoboticSJTU/RoboEden)).
+🚀 [RoboEden](https://www.ropl.ai/RoboEden/) is now available ([Website](https://www.ropl.ai/RoboEden/) / [Code](https://github.com/RoboticSJTU/RoboEden)).
