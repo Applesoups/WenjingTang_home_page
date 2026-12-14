@@ -9,6 +9,11 @@ nav_order: 2
 
 ## 2026
 
+**[RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice](https://arxiv.org/abs/2612.08837)**<br>
+**Wenjing Tang**, Jintian Cai, Yuan Liu, Jingwen Shang, Siwei Chen, Cewu Lu, Panpan Cai<br>
+_arXiv preprint arXiv:2612.08837_, 2026.<br>
+[arXiv](https://arxiv.org/abs/2612.08837) / [Website](https://www.ropl.ai/RoboEden/) / [Code](https://github.com/RoboticSJTU/RoboEden)
+
 **[PO-PDDL: Learning Symbolic POMDPs from Visual Demonstrations for Robot Planning Under Uncertainty](https://arxiv.org/abs/2606.15654)**<br>
 **Wenjing Tang**, Xuanjin Jin, Yuan Liu, Renming Huang, Cewu Lu, Panpan Cai<br>
 _Advances in Neural Information Processing Systems (NeurIPS)_, 2026.<br>
